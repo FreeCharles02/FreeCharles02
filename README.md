@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hello! 
+My name is Charles Kolb and this is my github! I'm a passionate about robotics, low level control systems and Machine Learning (particularly reinforcement learning!), 
+I also have a decent background in full stack web applications, please check out my [website](https://onthekolb.dev) for more info about me and have fun checking out my various projects and repos! 
+Thank you :)! 
+
 
 <!--
 **FreeCharles02/FreeCharles02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
